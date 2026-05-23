@@ -1,0 +1,140 @@
+/* Main3.css */
+
+.main3 {
+  width: 100%;
+  padding: 50px 7.1%;
+  background: #f5f5f5;
+  font-family: sans-serif;
+}
+
+/* Client Section */
+
+.client-section h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: #1d1635;
+}
+
+.client-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.client-image img {
+  width: 280px;
+  border-radius: 8px;
+}
+
+.client-text {
+  max-width: 350px;
+}
+
+.quote {
+  font-size: 55px;
+  color: #cfcfcf;
+}
+
+.client-text p {
+  color: #777;
+  line-height: 1.6;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.client-text h4 {
+  color: #1d1635;
+  font-size: 16px;
+}
+
+/* Download Section */
+
+.download-section {
+  margin-top: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.phones {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.phone {
+  width: 90px;
+  height: 190px;
+  background: white;
+  border: 3px solid #222;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.phone::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 35px;
+  height: 7px;
+  background: #222;
+  border-radius: 10px;
+}
+
+.center {
+  height: 230px;
+}
+
+.download-text {
+  max-width: 360px;
+}
+
+.download-text h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #1d1635;
+}
+
+.download-text p {
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.store-buttons img {
+  width: 130px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .client-content,
+  .download-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .phones {
+    justify-content: center;
+  }
+
+  .client-image img {
+    width: 220px;
+  }
+}
